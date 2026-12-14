@@ -1,6 +1,33 @@
 import java.util.*;
 class Demo{
 	public static void main(String args[]){
-		System.out.println("Hello World!");
+		Scanner input=new Scanner(System.in);
+		
+		System.out.println("\n\n\n\t\t\t\t\t __   ______             __");                
+		System.out.println("\t\t\t\t\t|  \\ /      \\           |  \\");                
+		System.out.println("\t\t\t\t\t \\$$|  $$$$$$\\  ______  | $$  _______");      
+		System.out.println("\t\t\t\t\t|  \\| $$   \\$$ |      \\ | $$ /       \\");      
+		System.out.println("\t\t\t\t\t| $$| $$        \\$$$$$$\\| $$|  $$$$$$$");      
+		System.out.println("\t\t\t\t\t| $$| $$   __  /      $$| $$| $$");            
+		System.out.println("\t\t\t\t\t| $$| $$__/  \\|  $$$$$$$| $$| $$_____");       
+		System.out.println("\t\t\t\t\t| $$ \\$$    $$ \\$$    $$| $$ \\$$     \\");      
+		System.out.println("\t\t\t\t\t \\$$  \\$$$$$$   \\$$$$$$$ \\$$  \\$$$$$$$");                                            
+		
+		System.out.println("\n   _   _                       _                        _____                                         _");                 
+		System.out.println("  | \\ | |                     | |                      / ____|                                       | |");                
+		System.out.println("  |  \\| |  _   _   _ __ ___   | |__     ___   _ __    | |        ___    _ __   __   __   ___   _ __  | |_    ___   _ __"); 
+		System.out.println("  | . ` | | | | | | '_ ` _ \\  | '_ \\   / _ \\ | '__|   | |       / _ \\  | '_ \\  \\ \\ / /  / _ \\ | '__| | __|  / _ \\ | '__|");
+		System.out.println("  | |\\  | | |_| | | | | | | | | |_) | |  __/ | |      | |____  | (_) | | | | |  \\ V /  |  __/ | |    | |_  |  __/ | |");   
+		System.out.println("  |_| \\_|  \\__,_| |_| |_| |_| |_.__/   \\___| |_|       \\_____|  \\___/  |_| |_|   \\_/    \\___| |_|     \\__|  \\___| |_|");   
+		System.out.println("\n===========================================================================================================================");                                                                                                                            
+		
+		System.out.println("\n\n\n\t[01] Decimal Converter");
+		System.out.println("\n\t[02] Binary Converter");
+		System.out.println("\n\t[03] Octal Converter");
+		System.out.println("\n\t[04] Hexadecimal Converter");
+		System.out.println("\n\t[05] Roman Number Converter");
+		
+		System.out.print("\n\nEnter Option -> ");
+		int option=input.nextInt();
 	}
 }
