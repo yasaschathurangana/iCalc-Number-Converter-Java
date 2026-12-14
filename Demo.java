@@ -95,6 +95,17 @@ class Demo{
 						binaryNumber = binaryNumber/10;
 					}
 					System.out.println("\n\tDecimal Number: "+decimal);
+					
+					//-----------Binary to Octal----------
+					int octal = 0;
+					int base2 = 1;
+					int temp3=decimal;
+					while(temp3 > 0){
+						octal = octal + (temp3%8)*base2;
+						temp3 = temp3/8;
+						base2 = base2*10;
+					}
+					System.out.println("\tOctal number: "+octal);
 		}
 	}
 }
