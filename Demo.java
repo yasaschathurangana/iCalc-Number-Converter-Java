@@ -35,8 +35,8 @@ class Demo{
                         L2:do{
                             System.out.println("+-------------------------------------------+");
                             System.out.println("|            Decimal Converter              |");
-                            System.out.println("+-------------------------------------------+");
-                            System.out.print("\n\nEnter an Decimal number: ");
+                            System.out.println("+-------------------------------------------+\n\n");
+                            System.out.print("Enter an Decimal number: ");
                             int decimal = input.nextInt();
                             int temp=decimal;
                             if(decimal>=0){
