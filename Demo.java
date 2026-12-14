@@ -280,6 +280,57 @@ class Demo{
                                             }
 
                                             System.out.println("\n\tRoman numeral: " + roman);
+                            
+                            case 2: //roman to decimal
+                                    System.out.println("+------------------------------------------------------------------+");
+                                    System.out.println("|            Roman Number to Decimal Number Converter              |");
+                                    System.out.println("+------------------------------------------------------------------+");
+                                    System.out.print("\n\nEnter an Roman number: ");
+                                    String roman = System.console().readLine();
+                                    int decimal = 0; 
+                                    for (int i = 0; i < roman.length(); i++) {
+                                        char ch = roman.charAt(i);
+                                        switch (ch) {
+                                            case 'M':
+                                                decimal += 1000;
+                                                break;
+                                            case 'D':
+                                                decimal += 500;
+                                                break;
+                                            case 'C':
+                                                if (i < roman.length() - 1 && (roman.charAt(i+1) == 'D' || roman.charAt(i+1) == 'M')) {
+                                                    decimal -= 100;
+                                                } else {
+                                                    decimal += 100;
+                                                }
+                                                break;
+                                            case 'L':
+                                                decimal += 50;
+                                                break;
+                                            case 'X':
+                                                if (i < roman.length() - 1 && (roman.charAt(i+1) == 'L' || roman.charAt(i+1) == 'C' || roman.charAt(i+1) == 'M')) {
+                                                    decimal -= 10;
+                                                } else {
+                                                    decimal += 10;
+                                                }
+                                                break;
+                                            case 'V':
+                                                decimal += 5;
+                                                break;
+                                            case 'I':
+                                                if (i < roman.length() - 1 && (roman.charAt(i+1) == 'V' || roman.charAt(i+1) == 'X' || roman.charAt(i+1) == 'L' || roman.charAt(i+1) == 'C' || roman.charAt(i+1) == 'D' || roman.charAt(i+1) == 'M')) {
+                                                    decimal -= 1;
+                                                } else {
+                                                    decimal += 1;
+                                                }
+                                                break;
+                                            default:
+                                                System.out.println("Invalid Roman numeral!");
+                                                return;
+                                        }
+                                    }
+
+                                    System.out.println("\n\tDecimal number: " + decimal); 
 		}
 	}
 }
