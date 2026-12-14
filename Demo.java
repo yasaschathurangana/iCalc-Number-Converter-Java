@@ -120,6 +120,14 @@ class Demo{
 						temp4 = temp4/16;
 					}
 					System.out.println("\tHexadecimal number: "+hex);
+					
+			case 3: //Octal Converter
+					System.out.println("+-------------------------------------------+");
+					System.out.println("|              Octal Converter              |");
+					System.out.println("+-------------------------------------------+");
+					System.out.print("\n\nEnter an Octal number: ");
+					int octal = input.nextInt();
+					int temp=octal;
 		}
 	}
 }
