@@ -196,6 +196,16 @@ class Demo{
 						temp2 /= 2;
 					}
 					System.out.println("\tBinary Number: " + binary);
+					
+					//-----------HexaDecimal to Octal----------
+					int temp3 = decimal;
+					String octal = "";
+					while (temp3 > 0) {
+						int remainder = temp3 % 8;
+						octal = remainder + octal;
+						temp3 /= 8;
+					}
+					System.out.println("\tOctal Number: " + octal);
 		}
 	}
 }
