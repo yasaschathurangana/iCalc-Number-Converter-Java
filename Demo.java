@@ -162,6 +162,14 @@ class Demo{
 						decimal = decimal/16;
 					}
 					System.out.println("\tHexadecimal Number: "+hex);
+			
+			case 4: //HexaDecimal Converter
+					
+					System.out.println("+-------------------------------------------+");
+					System.out.println("|            HexaDecimal Converter          |");
+					System.out.println("+-------------------------------------------+");
+					System.out.print("\n\nEnter an HexaDecimal number : ");
+					String hex = System.console().readLine();
 		}
 	}
 }
