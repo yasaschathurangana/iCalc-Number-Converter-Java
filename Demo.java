@@ -170,6 +170,22 @@ class Demo{
 					System.out.println("+-------------------------------------------+");
 					System.out.print("\n\nEnter an HexaDecimal number : ");
 					String hex = System.console().readLine();
+					
+					//-----------HexaDecimal to Decimal----------
+					int decimal = 0;
+					for (int i = hex.length()-1, j = 0; i >= 0; i--, j++) {
+						char c = hex.charAt(i);
+						int digit = 0;
+						if (c >= '0' && c <= '9') {
+							digit = c - '0';
+						} else if (c >= 'A' && c <= 'F') {
+							digit = c - 'A' + 10;
+						} else if (c >= 'a' && c <= 'f') {
+							digit = c - 'a' + 10;
+						}
+						decimal += digit * Math.pow(16, j);
+					}
+					System.out.println("\n\tDecimal Number: " + decimal);
 		}
 	}
 }
