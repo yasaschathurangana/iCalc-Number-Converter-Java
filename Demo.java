@@ -128,6 +128,17 @@ class Demo{
 					System.out.print("\n\nEnter an Octal number: ");
 					int octal = input.nextInt();
 					int temp=octal;
+					
+					//-----------Octal to Decimal----------
+					int decimal = 0;
+					int base = 1;
+					while(octal > 0){
+						int rem = octal%10;
+						decimal = decimal + rem*base;
+						base = base*8;
+						octal = octal/10;
+					}
+					System.out.println("\n\tDecimal Number: "+decimal);
 		}
 	}
 }
