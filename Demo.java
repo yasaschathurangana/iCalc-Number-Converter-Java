@@ -149,6 +149,19 @@ class Demo{
 						temp2 /= 2;
 					}
 					System.out.println("\tBinary Number: " + binary);
+					
+					//-----------Octal to Hexa Decimal----------
+					String hex = "";
+					while(decimal > 0){
+						int rem = decimal%16;
+						if(rem<10){
+							hex = rem + hex;
+						}else{
+							hex = (char)(rem+55) + hex;
+						}
+						decimal = decimal/16;
+					}
+					System.out.println("\tHexadecimal Number: "+hex);
 		}
 	}
 }
