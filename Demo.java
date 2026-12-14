@@ -206,6 +206,15 @@ class Demo{
 						temp3 /= 8;
 					}
 					System.out.println("\tOctal Number: " + octal);
+			
+			case 5: //Roman Converter
+					System.out.println("+--------------------------------------------------------------+");
+					System.out.println("|                     Roman Number Converter                   |");
+					System.out.println("+--------------------------------------------------------------+");
+					System.out.println("\n\n\t[01] Decimal Number to Roman Number Converter");
+					System.out.println("\n\t[02] Roman Number to Decimal Number Converter");
+					System.out.print("\n\nEnter an option -> ");
+					int option2=input.nextInt();
 		}
 	}
 }
