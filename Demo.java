@@ -139,6 +139,16 @@ class Demo{
 						octal = octal/10;
 					}
 					System.out.println("\n\tDecimal Number: "+decimal);
+					
+					//-----------Octal to Binary----------
+					int temp2 = decimal;
+					String binary = "";
+					while (temp2 > 0) {
+						int remainder = temp2 % 2;
+						binary = remainder + binary;
+						temp2 /= 2;
+					}
+					System.out.println("\tBinary Number: " + binary);
 		}
 	}
 }
