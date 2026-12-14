@@ -29,5 +29,26 @@ class Demo{
 		
 		System.out.print("\n\nEnter Option -> ");
 		int option=input.nextInt();
+		
+		switch(option){
+			case 1: //Decimal Converter
+					System.out.println("+-------------------------------------------+");
+					System.out.println("|            Decimal Converter              |");
+					System.out.println("+-------------------------------------------+\n\n");
+					
+					System.out.print("Enter an Decimal number: ");
+					int decimal=input.nextInt();
+					int temp=decimal;
+					
+					//-----------Decimal to Binary----------
+					int binary = 0;
+					int base = 1;
+					int temp2=decimal;
+					while(temp2 > 0){
+						binary = binary + (temp2%2)*base;
+						temp2 = temp2/2;
+						base = base*10;
+					}
+		}
 	}
 }
