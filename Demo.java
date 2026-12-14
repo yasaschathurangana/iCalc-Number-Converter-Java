@@ -75,6 +75,26 @@ class Demo{
 						temp4 = temp4/16;
 					}
 					System.out.println("\tHexadecimal number: "+hex);
+					
+			case 2: //Binary Converter
+					System.out.println("+-------------------------------------------+");
+					System.out.println("|            Binary Converter               |");
+					System.out.println("+-------------------------------------------+");
+					
+					System.out.print("\n\nEnter an Binary number: ");
+					int binaryNumber = input.nextInt();
+					int temp=binaryNumber;
+					
+					//-----------Binary to Decimal----------
+					int decimal = 0;
+					int base1 = 1;
+					while(binaryNumber > 0){
+						int rem = binaryNumber%10;
+						decimal = decimal + rem*base1;
+						base1 = base1*2;
+						binaryNumber = binaryNumber/10;
+					}
+					System.out.println("\n\tDecimal Number: "+decimal);
 		}
 	}
 }
