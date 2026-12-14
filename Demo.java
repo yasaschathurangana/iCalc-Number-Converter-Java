@@ -61,6 +61,20 @@ class Demo{
 						base1 = base1*10;
 					}
 					System.out.println("\tOctal number: "+octal);
+					
+					//-----------Decimal to Hexa Decimal----------
+					int temp4=decimal;
+					String hex = "";
+					while(temp4 > 0){
+						int rem = temp4%16;
+						if(rem<10){
+							hex = rem + hex;
+						}else{
+							hex = (char)(rem+55) + hex;
+						}
+						temp4 = temp4/16;
+					}
+					System.out.println("\tHexadecimal number: "+hex);
 		}
 	}
 }
