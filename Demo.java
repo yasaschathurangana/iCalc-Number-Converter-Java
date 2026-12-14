@@ -49,6 +49,18 @@ class Demo{
 						temp2 = temp2/2;
 						base = base*10;
 					}
+					System.out.println("\n\tBinary number: "+binary);
+					
+					//-----------Decimal to Octal----------
+					int octal = 0;
+					int base1 = 1;
+					int temp3=decimal;
+					while(temp3 > 0){
+						octal = octal + (temp3%8)*base1;
+						temp3 = temp3/8;
+						base1 = base1*10;
+					}
+					System.out.println("\tOctal number: "+octal);
 		}
 	}
 }
